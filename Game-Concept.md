@@ -16,3 +16,23 @@ Lily - Role, duties
 Description
 
 It is video game
+
+Key Features
+
+- Exploration of a variety of places
+- Environmental storytelling
+- Compelling story
+- Appealing graphics style
+- Periodically fixed camera angles to intensify gameplay and add a cinematic quality
+- Original soundtrack & sound effects
+- Multiple endings
+- Collectibles
+
+Genre
+
+Indie Psychological Horror (??) 
+
+Platform
+
+- PC Windows build
+- Itch.io
