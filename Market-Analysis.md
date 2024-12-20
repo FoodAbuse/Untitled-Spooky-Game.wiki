@@ -1,11 +1,16 @@
 **Target Market**
 
-Ages 15-30
+Ages 15-35
 Indie game enjoyers
+PSX Enjoyers
+Nostalgic gamers (old)
 Psychological game enjoyers
 
-Top performers in indie game sphere (narrative driven, psychological elements, cute aesthetic)
-Similar games (games 3 biggest competitors)
+Top performers in indie game sphere 
+
+
+Similar games/Competitors (games that are: narrative driven, have psychological elements, cute aesthetics)
+- 
 
 Feature Comparison 
 
